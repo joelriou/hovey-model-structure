@@ -1,0 +1,19 @@
+name = "hovey-model-structure"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["HoveyModelStructure"]
+lintDriver = "batteries/runLinter"
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/joelriou/mathlib4.git"
+rev = "hovey-model-structure-prerequisites"
+
+[[lean_lib]]
+name = "HoveyModelStructure"
