@@ -1,4 +1,5 @@
-joelriou:hovey-model-structure-prerequisites
+This depends on the branch joelriou:hovey-model-structure-prerequisites
+of mathlib, which was obtained by combining the following branches
 #45562 joelriou:accessible-categories
 #47602 joelriou:smith-theorem
 #47679 joelriou:has-localization
