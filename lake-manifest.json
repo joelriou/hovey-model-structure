@@ -5,7 +5,7 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "ed00ce47c74ebf040b487fc8734583162eb9d57b",
+   "rev": "de49ea1638a52008aff1549bfa69e15f40a26a68",
    "name": "mathlib",
    "manifestFile": "lake-manifest.json",
    "inputRev": "hovey-model-structure-prerequisites",

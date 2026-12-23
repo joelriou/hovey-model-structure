@@ -6,6 +6,7 @@ Authors: Joël Riou, Blake Farman
 module
 
 public import HoveyModelStructure.MorphismProperty.IsStableUnderFilteredColimits
+public import HoveyModelStructure.SolutionSetCondition
 public import Mathlib.AlgebraicTopology.ModelCategory.SmithTheorem.Basic
 public import Mathlib.Algebra.Homology.GrothendieckAbelian
 public import Mathlib.Algebra.Homology.Pullbacks
@@ -128,15 +129,6 @@ lemma cofibrations_eq_llp_rlp_generatingMonomorphisms
 
 lemma monomorphisms_rlp_le_quasiIso :
     (monomorphisms (CochainComplex C ℤ)).rlp ≤ quasiIso _ _ := sorry
-
-lemma solutionSetCondition_quasiIso_eq_top
-    [IsGrothendieckAbelian.{w} C] [IsLocallyPresentable.{w} C] :
-    solutionSetCondition.{w} (quasiIso C (.up ℤ )) = ⊤ := by
-  -- The idea is that quasi-isomorphisms are the intersection
-  -- of the inverse images of isomorphisms by the homology funtors.
-  -- use `ObjectProperty.isCardinalAccessibleCategory_inverseImage_and` and
-  -- `SolutionSetCondition.of_isCardinalAccessible`
-  sorry
 
 lemma solutionSetCondition_weakEquivalence
     [IsGrothendieckAbelian.{w} C] [IsLocallyPresentable.{w} C] :
