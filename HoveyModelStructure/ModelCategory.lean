@@ -5,7 +5,7 @@ Authors: Joël Riou, Blake Farman
 -/
 module
 
-public import HoveyModelStructure.IsStableUnderFilteredColimits
+public import HoveyModelStructure.MorphismProperty.IsStableUnderFilteredColimits
 public import Mathlib.AlgebraicTopology.ModelCategory.SmithTheorem.Basic
 public import Mathlib.Algebra.Homology.GrothendieckAbelian
 public import Mathlib.Algebra.Homology.Pullbacks
